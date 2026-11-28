@@ -6,3 +6,7 @@ This is a simple webui where u can put all ur network devices. with ips to creat
 it can add clickable links to easily acces hosted services through it or whatever do w it.
 
 i js needed this so i made it so uh ye that.
+
+
+easy to run. js put it on a webserver and itll basically js work (tested with caddy)
+itll create a data.json file to store everything
