@@ -10,3 +10,5 @@ i js needed this so i made it so uh ye that.
 
 easy to run. js put it on a webserver and itll basically js work (tested with caddy)
 itll create a data.json file to store everything
+
+planning to add physical port number labels and what not later
